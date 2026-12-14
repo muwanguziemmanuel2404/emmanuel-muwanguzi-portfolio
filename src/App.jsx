@@ -546,7 +546,7 @@ function App() {
           <div className="contact-grid">
             <a href="mailto:muwanguziemmanuel2404@gmail.com">
               <span>Email</span>
-              muwanguziemmanuel2404@gmail.com
+              muwanguziemmah64@gmail.com
             </a>
 
             <a
